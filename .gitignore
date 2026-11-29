@@ -1,0 +1,24 @@
+# data sets are downloaded by the user, not redistributed
+data/*.xlsx
+data/*.zip
+data/*.pkl
+data/olist/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# run logs
+output/tables_repaired/*.txt
+
+# earlier version of the project, not part of this release
+main.py
+baselines/
+visualization/
+enhancements/
+debt/technical_debt.py
+evaluation/experiment_runner.py
+output/figures/
+output/tables/
+output/tables_repaired/repaired_results.json
